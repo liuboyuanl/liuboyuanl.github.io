@@ -15,5 +15,6 @@ Before joining Northeastern University, I received my M.Eng. degree in Mechanica
 - **Embodied AI and Robotic Manipulation**
 
 
-{% include_relative _includes/publications.md %}
+{% include publications.md category="recent" title="Recent Work" %}
 
+{% include publications.md category="previous" title="Previous Work" %}

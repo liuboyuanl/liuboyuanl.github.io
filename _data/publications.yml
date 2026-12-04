@@ -1,4 +1,4 @@
-main:
+recent:
 
   # - title: Continual Learning for Abdominal Multi-Organ and Tumor Segmentation
   #   authors: Yixiao Zhang, Xinyi Li, Huimiao Chen, Alan Yuille, <strong>Yaoyao Liu*</strong>, Zongwei Zhou* (*Corresponding authors)
@@ -10,9 +10,32 @@ main:
   #   image: ./assets/img/teaser_example_2.webp
   #   notes: Early Accept
 
+previous:
+
   - title: "Two-Stage Convolutional Neural Networks for Diagnosing the Severity of Alternaria Leaf Blotch Disease of the Apple Tree"
-    authors: <strong>Bo-Yuan Liu</strong>, Ke-Jun Fan, Wen-Hao Su, Yankun Peng
+    authors: <strong>Bo-Yuan Liu</strong>, Ke-Jun Fan, Wen-Hao Su†, Yankun Peng († Corresponding authors)
     conference_short: RS
     conference: Remote Sensing <strong>(RS)</strong>, 2022.
     pdf: https://www.mdpi.com/2072-4292/14/11/2519
-    image: ./assets/img/remotesensing-14-02519-g003.png
+    image: ./assets/img/pub/pre-rs-22.png
+  
+  - title: "Discrimination of Deoxynivalenol Levels of Barley Kernels Using Hyperspectral Imaging in Tandem with Optimized Convolutional Neural Network"
+    authors: Ke-Jun Fan*, <strong>Bo-Yuan Liu*</strong>, Wen-Hao Su†, Yankun Peng († Corresponding authors) (* Equal contribution)
+    conference_short: Sensors
+    conference: Sensors, 2023
+    pdf: https://pmc.ncbi.nlm.nih.gov/articles/PMC10007200/
+    image: ./assets/img/pub/pre-sensors-23.jpg
+  
+  - title: "Semi-supervised deep learning framework based on modified pyramid scene parsing network for multi-label fine-grained classification and diagnosis of apple leaf diseases"
+    authors: Ke-Jun Fan, <strong>Bo-Yuan Liu</strong>, Wen-Hao Su†, Yankun Peng († Corresponding authors)
+    conference_short: EAAI
+    conference: Engineering Applications of Artificial Intelligence <strong>(EAAI)</strong>, 2025.
+    pdf: https://www.sciencedirect.com/science/article/pii/S0952197625007432
+    image: ./assets/img/pub/pre-eaai-25.png
+  
+  - title: "Convolutional Neural Network and Hyperspectral Imaging for Detection of Deoxynivalenol Levels of Barley Kernels"
+    authors: <strong>Bo-Yuan Liu</strong>, Ke-Jun Fan, Wen-Hao Su† († Corresponding authors)
+    conference_short: IIKI
+    conference: 2024 International Conference on Identification, Information and Knowledge in the Internet of Things <strong>(IIKI)</strong>, 2024.
+    pdf: https://ieeexplore.ieee.org/abstract/document/10917588
+    image: ./assets/img/pub/pre-iiki-24.gif

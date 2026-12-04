@@ -10,6 +10,9 @@ recent:
   #   image: ./assets/img/teaser_example_2.webp
   #   notes: Early Accept
   - title: "KGTR: A Keypoint Grasp Transformer with Plane-Aware Differentiable PnP for Parallel-Jaw Robotic Grasp Detection"
+    conference_short: TASE
+    conference: IEEE Transactions on Automation Science and Engineering <strong>(TASE)</strong>, 2026.
+    notes: Early Accept
 
 previous:
 

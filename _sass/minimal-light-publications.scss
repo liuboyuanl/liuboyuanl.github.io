@@ -212,26 +212,26 @@ blockquote {
         }
       }
 
-      .teaser {
-          display: block;
-          width: 260px;
-          max-width: 100%;
-          height: auto;
-          margin: 5px auto;
-          border-radius: 0;
-          box-shadow: none;
-      }
-
       // .teaser {
-      //   border-radius: 8px;
-      //   box-shadow: 3px 3px 6px #888;
-      //   height: 123px;
-      //   width: 270px;
-      //   margin-top: 5px;
-      //   margin-left: 5px;
-      //   margin-bottom: 5px;
-      //   object-fit: cover;
+      //     display: block;
+      //     width: 180px;
+      //     max-width: 100%;
+      //     height: auto;
+      //     margin: 5px auto;
+      //     border-radius: 0;
+      //     box-shadow: none;
       // }
+
+      .teaser {
+        border-radius: 8px;
+        box-shadow: 3px 3px 6px #888;
+        height: 123px;
+        width: 270px;
+        margin-top: 5px;
+        margin-left: 5px;
+        margin-bottom: 5px;
+        object-fit: cover;
+      }
     }
   }
 }

@@ -37,10 +37,3 @@ previous:
     pdf: https://www.sciencedirect.com/science/article/pii/S0952197625007432
     image: ./assets/img/pub/pre-eaai-25.jpg
   
-  - title: "Convolutional Neural Network and Hyperspectral Imaging for Detection of Deoxynivalenol Levels of Barley Kernels"
-    authors: <strong>Bo-Yuan Liu</strong>, Ke-Jun Fan, Wen-Hao Su†
-    conference_short: IIKI
-    conference: 2024 International Conference on Identification, Information and Knowledge in the Internet of Things <strong>(IIKI)</strong>, 2024.
-    pdf: https://ieeexplore.ieee.org/abstract/document/10917588
-    image: ./assets/img/pub/pre-iiki-24.gif
-  

@@ -2,6 +2,11 @@
 
 <h2 id="{{ include.category }}" class="publications-heading">{{ include.title }}</h2>
 
+<p class="publication-note">
+  <sup>†</sup> Corresponding authors;&nbsp;
+  <sup>*</sup> Equal contribution.
+</p>
+
 <div class="publications">
 <ol class="bibliography">
 

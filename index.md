@@ -16,14 +16,5 @@ Before joining Northeastern University, I received my M.Eng. degree in Mechanica
 
 {% include publications.md category="recent" title="Recent Work" %}
 
-<p class="publication-note">
-  <sup>†</sup> Corresponding authors;&nbsp;
-  <sup>*</sup> Equal contribution.
-</p>
 
 {% include publications.md category="previous" title="Previous Work" %}
-
-<p class="publication-note">
-  <sup>†</sup> Corresponding authors;&nbsp;
-  <sup>*</sup> Equal contribution.
-</p>

@@ -213,15 +213,13 @@ blockquote {
       }
 
       .teaser {
-          border-radius: 4px;
+          display: block;
+          width: 130px;
+          max-width: 100%;
+          height: auto;
+          margin: 5px auto;
+          border-radius: 0;
           box-shadow: none;
-          width: 100%;
-          max-width: 270px;
-          height: 123px;
-          margin-top: 5px;
-          margin-left: 5px;
-          margin-bottom: 5px;
-          object-fit: contain;
       }
 
       // .teaser {

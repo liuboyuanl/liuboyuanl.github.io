@@ -4,19 +4,16 @@ layout: homepage
 
 ## About Me
 
-I am a Ph.D. student at ...
+I am a Ph.D. student in the College of Information Science and Engineering at Northeastern University, China. My research interests include computer vision, robot learning, and embodied AI, with a particular focus on learning-based robotic manipulation.
+
+Before joining Northeastern University, I received my M.Eng. degree in Mechanical Engineering from China Agricultural University and my B.Eng. degree in Vehicle Engineering from Northeast Forestry University. I also worked as an AI Algorithm Engineer at JINGWEI HIRAIN Technology.
 
 ## Research Interests
 
-- **Computer Vision:** image recognition, image generation, video captioning
-- **Machine Learning:** meta-learning, incremental learning, transfer learning
+- **Computer Vision**
+- **Robot Learning**
+- **Embodied AI and Robotic Manipulation**
 
-## News
-
-- **[Feb. 2020]** Our paper about incremental learning is accepted to CVPR 2020.
-- **[Feb. 2020]** We will host the ACM Multimedia Asia 2020 conference in Singapore!
-- **[Sept. 2019]** Our paper about few-shot learning is accepted to NeurIPS 2019.
-- **[Mar. 2019]** Our paper about few-shot learning is accepted to CVPR 2019.
 
 {% include_relative _includes/publications.md %}
 

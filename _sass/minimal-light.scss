@@ -274,7 +274,7 @@ footer {
   }
 
   &.avatar {
-    border-radius: 100%;
+    border-radius: 0;
 
     &:before {
       display: none;
@@ -282,15 +282,17 @@ footer {
 
     img {
       border-radius: 0%;
-      width: 45%;
-      padding: 20px;
+      width: 100%;
+      height: auto;
+      padding: 0;
+      display: block;
     }
   }
 }
 
 #header .image.avatar {
   margin: 0 0 1em 0;
-  width: 8em;
+  width: 10em;
 }
 
 // ---------------------------------------------------------------------------
@@ -534,7 +536,7 @@ header ul {
   }
 
   .image.avatar img {
-    width: 117px;
+    width: 100%;
   }
 
   #head1o2, #head2o2 {
@@ -556,7 +558,7 @@ header ul {
   }
 
   .image.avatar img {
-    width: 95px;
+    width: 100%;
   }
 }
 

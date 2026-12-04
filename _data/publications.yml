@@ -9,6 +9,7 @@ recent:
   #   bibtex: https://bib.yliu.me/MICCAI23.txt
   #   image: ./assets/img/teaser_example_2.webp
   #   notes: Early Accept
+  - title: "KGTR: A Keypoint Grasp Transformer with Plane-Aware Differentiable PnP for Parallel-Jaw Robotic Grasp Detection"
 
 previous:
 
@@ -43,5 +44,4 @@ previous:
     pdf: https://ieeexplore.ieee.org/abstract/document/10917588
     image: ./assets/img/pub/pre-iiki-24.gif
     note: † Corresponding authors
-  
   
